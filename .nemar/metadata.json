@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Delineating neural contributions to EEG-based speech decoding",
-  "description": "This dataset comprises 128-channel EEG recordings collected during a speech production paradigm designed to investigate neural correlates of overt, minimally overt, and covert speech. Participants produced one of five color words under each speech condition, with additional peripheral recordings including EOG, EMG, microphone, and display markers to support speech decoding analyses. The dataset includes both calibration sessions for decoder training and online sessions for real-time decoding evaluation.",
-  "methods_description": "128-channel EEG was recorded alongside bipolar EOG, EMG (upper and lower orbicularis oris), microphone, and display channels, plus a trigger channel marking trial onsets. Each trial consisted of 5 repetitions of a spoken color word (1.25 sec per repetition) under overt, minimally overt, or covert speech conditions. EEG channels were recorded with a 10x preamp gain, and raw values were converted to Volts (×1e-6).",
+  "description": "This dataset contains 128-channel EEG recordings acquired while participants produced one of five color words (green, magenta, orange, violet, yellow) under overt, minimally overt, and covert speech conditions. Each trial comprises five repetitions of the same word. Auxiliary channels (EOG, orbicularis oris EMG, microphone, display, trigger) support delineating neural versus non-neural contributions to EEG-based speech decoding. Sessions include calibration data for decoder training and online real-time decoding.",
+  "methods_description": "128-channel EEG was recorded with a 10x preamp gain, together with bipolar EOG, EMG of the upper and lower orbicularis oris, microphone, display, and trigger channels (139 channels total). Each trial consisted of 5 repetitions of a single color word at 1.25 s per repetition, in calibration and online decoding sessions.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -32,13 +32,13 @@
       "term": "speech decoding"
     },
     {
+      "term": "speech production"
+    },
+    {
       "term": "covert speech"
     },
     {
-      "term": "Speech Production Measurement",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013068"
+      "term": "brain-computer interface"
     },
     {
       "term": "Electromyography",
@@ -46,7 +46,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -84,7 +86,7 @@
     "eeg"
   ],
   "sizes": [
-    "1.7 GB (22 files)"
+    "1.62 GB (22 files)"
   ],
   "formats": [
     ".edf",
